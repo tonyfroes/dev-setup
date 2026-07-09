@@ -1,0 +1,11 @@
+# dev-setup: Oh My Posh + aliases
+DEV_SETUP_ROOT="__DEV_SETUP_ROOT__"
+OMP_CONFIG="$DEV_SETUP_ROOT/terminal/oh-my-posh.omp.json"
+
+if command -v oh-my-posh >/dev/null 2>&1 && [[ -f "$OMP_CONFIG" ]]; then
+  eval "$(oh-my-posh init bash --config "$OMP_CONFIG")"
+fi
+
+alias g='git'
+alias d='docker'
+alias dev-setup='cd "$DEV_SETUP_ROOT"'

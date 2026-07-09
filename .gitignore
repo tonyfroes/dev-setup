@@ -1,0 +1,32 @@
+# Environment & credentials (never commit)
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.secret
+credentials.json
+**/secrets/
+**/local/
+
+# SSH keys
+id_rsa
+id_ed25519
+id_ecdsa
+
+# Backups
+*.backup.*
+
+# Python
+__pycache__/
+.venv/
+.python-version
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

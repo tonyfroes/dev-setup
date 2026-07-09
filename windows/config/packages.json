@@ -1,0 +1,15 @@
+{
+  "dev": [
+    "Git.Git",
+    "OpenJS.NodeJS.LTS",
+    "Python.Python.3.14",
+    "Python.Launcher",
+    "Docker.DockerDesktop",
+    "Anysphere.Cursor",
+    "Microsoft.VisualStudioCode",
+    "Microsoft.WindowsTerminal",
+    "JanDeDobbeleer.OhMyPosh",
+    "Bruno.Bruno",
+    "Microsoft.PowerToys"
+  ]
+}

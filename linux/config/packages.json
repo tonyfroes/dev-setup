@@ -1,0 +1,16 @@
+{
+  "dev": [
+    { "id": "git", "type": "apt", "packages": ["git"] },
+    { "id": "nodejs-lts", "type": "nodejs" },
+    {
+      "id": "python",
+      "type": "apt",
+      "packages": ["python3", "python3-pip", "python3-venv"]
+    },
+    { "id": "docker", "type": "docker" },
+    { "id": "vscode", "type": "vscode" },
+    { "id": "cursor", "type": "cursor" },
+    { "id": "oh-my-posh", "type": "oh-my-posh" },
+    { "id": "bruno", "type": "bruno" }
+  ]
+}

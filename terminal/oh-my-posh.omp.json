@@ -1,0 +1,56 @@
+{
+  "$schema": "https://ohmyposh.dev/schema.json",
+  "version": 3,
+  "final_space": true,
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "segments": [
+        {
+          "type": "path",
+          "style": "plain",
+          "foreground": "#61AFEF",
+          "properties": {
+            "style": "folder",
+            "max_depth": 2
+          }
+        },
+        {
+          "type": "git",
+          "style": "plain",
+          "foreground": "#98C379",
+          "foreground_templates": ["{{ if .Working.Changed }}#E5C07B{{ end }}"],
+          "properties": {
+            "branch_icon": "",
+            "fetch_status": true
+          }
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "right",
+      "segments": [
+        {
+          "type": "node",
+          "style": "plain",
+          "foreground": "#C678DD"
+        },
+        {
+          "type": "python",
+          "style": "plain",
+          "foreground": "#56B6C2"
+        },
+        {
+          "type": "executiontime",
+          "style": "plain",
+          "foreground": "#ABB2BF",
+          "properties": {
+            "threshold": 5000
+          }
+        }
+      ]
+    }
+  ]
+}

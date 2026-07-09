@@ -1,0 +1,37 @@
+{
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+  "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+  "profiles": {
+    "defaults": {
+      "font": {
+        "face": "CaskaydiaCove Nerd Font",
+        "size": 13
+      },
+      "colorScheme": "Campbell Powershell",
+      "startingDirectory": "%USERPROFILE%"
+    },
+    "list": [
+      {
+        "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+        "name": "PowerShell",
+        "commandline": "pwsh.exe -NoLogo",
+        "icon": "terminal_powershell"
+      },
+      {
+        "guid": "{b453ae6f-59ae-43ba-b608-9a1e004846642}",
+        "name": "Command Prompt",
+        "commandline": "cmd.exe",
+        "hidden": true
+      },
+      {
+        "guid": "{0caa0ead-69cb-4bc6-6fd5-cf4979e62129}",
+        "name": "Ubuntu (WSL)",
+        "source": "Windows.Terminal.Wsl",
+        "hidden": false
+      }
+    ]
+  },
+  "actions": [],
+  "schemes": [],
+  "themes": []
+}
